@@ -1,9 +1,10 @@
 :root{
     --primary-color: #2563eb;
     --text-color: #2563eb;
+    --text-light: #5d5d5d;
 }
 
-body{
+*{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -13,12 +14,20 @@ body{
 .container{
     max-width: 1300px;
     margin:0 auto;
-    padding-inline:  0.5rem; /*Imaginary border*/
+    padding-inline:  1rem; /*Imaginary border*/
+}
+section{
+    border-bottom: 1px solid;
+    padding-block: 1.5rem;
 }
 header{
   
     padding-block: 1rem;
     box-shadow: 0 0 10px #ccc;
+    position: sticky;
+    z-index:99;
+    top: 0;
+    background-color: white;
 }
 .header-items{
     display: flex;
@@ -45,12 +54,103 @@ header .actions{
     display:flex;
     gap:0.5rem;
 }
-
+/* Hero Styles */
+.hero-image{
+    max-width: 100%;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 8px 8px 14px var(--text-light);
+}
+.hero-items h1 span{
+           color: var(--primary-color);
+}
+.hero-items p{
+    color:var(--text-light);
+    padding-block: 1rem;
+}
+.hero-items button{
+    padding-inline:1.5rem;
+    padding-block: 0.5rem;
+    border-radius: 10px;
+    border: none;
+    background-color: white;
+    cursor: pointer;
+}
+.hero-items button:hover{
+    text-decoration: underline;
+}
+.hero-items .explore{
+    background-color: var(--primary-color);
+    color: white;
+}
+.hero-items .shop-now{
+    color: var(--primary-color);
+    
+    border: 1px solid var(--primary-color);
+}
+section h2{
+    text-align: center;
+    font-weight: 500;
+    color: var(--text-color);
+    padding-bottom: 2rem;
+}
+.benefit-card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    flex-direction: column;
+    
+}
+.benefit-card span{
+    background-color: #4e81f0;
+    padding: 0.8rem 1rem;
+    border-radius: 100%;
+    font-size: 2rem;
+                                     
+}
+.benefit-items{
+    display:flex;
+    flex-direction: column;
+    gap: 3rem;
+}
 @media(min-width:768px){
+    section{
+    border-bottom: 1px solid;
+    padding-block: 4rem;
+}
     header nav{
         display: flex;
         gap: 1rem;
         justify-content: center;
         align-items: center;
     }
+    .hero-items{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 2rem;
+        align-items: center;
+    }
+    .benefit-items{
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+  
+}    
+}
+@media(min-width: 1200px){
+     .hero-items{
+        gap: 4rem;   
+    }
+    .hero-items h1{
+        font-size: 3rem;;
+    }
+    .hero-items button{
+        padding-inline: 2.5rem;
+        padding-block: 0.8rem;
+        font-size: 1rem;
+    }
+    .benefit-items{
+    display:grid;
+    grid-template-columns: repeat(4,1);
+}
 }
