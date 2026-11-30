@@ -91,7 +91,7 @@ header .actions{
 section h2{
     text-align: center;
     font-weight: 500;
-    color: var(--text-color);
+  
     padding-bottom: 2rem;
 }
 .benefit-card{
@@ -103,16 +103,23 @@ section h2{
     
 }
 .benefit-card span{
-    background-color: #4e81f0;
+    background-color: #ffffff;
     padding: 0.8rem 1rem;
     border-radius: 100%;
     font-size: 2rem;
                                      
 }
+#benefits{
+    background-color: #9fbdff;
+}
 .benefit-items{
     display:flex;
     flex-direction: column;
     gap: 3rem;
+}
+/* Featured Products Style */
+.featured-products{
+
 }
 @media(min-width:768px){
     section{
@@ -134,7 +141,7 @@ section h2{
     .benefit-items{
     display:grid;
     grid-template-columns: 1fr 1fr;
-  
+  gap:1rem;
 }    
 }
 @media(min-width: 1200px){
@@ -150,7 +157,7 @@ section h2{
         font-size: 1rem;
     }
     .benefit-items{
-    display:grid;
-    grid-template-columns: repeat(4,1);
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
 }
 }
