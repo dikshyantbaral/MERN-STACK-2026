@@ -10,6 +10,9 @@
     box-sizing: border-box;
     font-family: "Poppins";
 }
+html{
+    scroll-behavior: smooth;
+}
 /* Header Styles */
 .container{
     max-width: 1300px;
@@ -270,6 +273,9 @@ section h2{
 }
 
 /* Testimonials  */
+#testimonials{
+     background-color: #fbfbfb;
+}
 .reviews{
     display: grid;
     grid-template-columns: 1fr;
@@ -302,7 +308,49 @@ section h2{
 }
 /* Contact Styles  */
 form{
-    border: 1px solid;
+    
+    border-radius: 15px;
+    padding: 2rem 2.5rem;
+    box-shadow:0px 5px 8px #d1d1d1;
+}
+form input, textarea{
+    width: 100%;
+  
+    margin-top: 0.25rem;
+    margin-bottom:1rem ;
+    padding: 0.25rem 0.75rem;
+    border-radius: 8px;
+    border:1px solid #d1d1d1;
+}
+form h3{
+    color:var(--primary-color);
+    font-weight: 500;
+    margin-bottom: 1rem;
+}
+textarea{
+    resize: vertical;
+}
+form button{
+    padding: 1rem 2rem;
+    border-radius: 10px;
+    border: none;
+    background-color: var(--primary-color);
+    color: white;
+}
+.contact-items{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap:2rem;
+}
+.contact-items iframe{
+    width:100%;
+    border-radius: 15px;
+}
+footer{
+    text-align: center;
+    padding-block: 1rem;
+    background-color: var(--primary-color);
+    color:white;
 }
 /* Tablets */
 @media(min-width:768px){
@@ -335,6 +383,11 @@ form{
 .reviews{
     grid-template-columns: repeat(2,1fr);
     gap:1rem;
+}
+.contact-items{
+    grid-template-columns: 1fr 1fr;
+    gap:1rem;
+  
 }
 }
 
